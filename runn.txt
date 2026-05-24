@@ -1,0 +1,6 @@
+# uvicorn trip_travel.main:app --reload
+# ngrok http 8000
+# line console menu น้องแอ่วเหนือ massaging API
+# .venv\Scripts\activate
+# adk web
+# บรรทัด297 ใน main.py ถ้าใช้adkให้ปิด ใช้lineให้เปิด
