@@ -41,7 +41,7 @@ pip install fastapi google-adk google-genai line-bot-sdk notion-client python-do
 
 > หากต้องการติดตั้ง dependency แบบครบจาก `pyproject.toml` ให้ใช้แพ็กเกจจัดการ dependency ที่รองรับ PEP 621 เช่น Poetry หรือ Pip 23+ ที่สนับสนุน pyproject
 
-## ตัวแปรสภาพแวดล้อม (Environment Variables)
+## Environment Variables
 
 สร้างไฟล์ `.env` แล้วใส่ค่าต่อไปนี้:
 
